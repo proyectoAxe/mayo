@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cora.css">
+    <title>....</title>
+</head>
+<body>
+    <div id="contador" class="contador" >5</div>
+    <div class="container">
+        <div class="tenor-gif-embed" data-postid="13082239200333412930" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/khanov1-gif-11000679121036284802">Khanov1 GIF</a>from <a href="https://tenor.com/search/khanov1-gifs">Khanov1 GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+        <h1>Prometo dar lo mejor de mi deberas :) </h1>
+    </div>
+    
+    <script>
+      let contadorElement = document.getElementById("contador");
+    let timeLeft = 3;
+
+    const redirectToPage = () => {
+      // Almacena que el audio ha comenzado en localStorage
+      localStorage.setItem("audioStarted", "true");
+      window.location.href = "rosas.html"; // Cambia esto al enlace que desees
+    }
+
+    const countdown = setInterval(function() {
+      contadorElement.innerText = `${timeLeft < 5 ? + timeLeft : timeLeft}`;
+      timeLeft--;
+      if (timeLeft < 0) {
+        clearInterval(countdown);
+        redirectToPage();
+      }
+    }, 1000);
+  
+</script>
+
+</body>
+</html>
